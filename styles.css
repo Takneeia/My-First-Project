@@ -263,6 +263,7 @@ nav {
     max-width: 100px;
     transition: all 300ms;
 }
+
 .language:hover .language__img {
     filter: brightness (80%);
     opacity: 0.86;
