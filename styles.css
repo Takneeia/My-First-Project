@@ -378,7 +378,8 @@ transform: all 500ms ease;
 }
 
 .project__description--link {
-    font-size: 20pxmargin-right: 16px;
+    font-size: 20px;
+    margin-right: 16px;
 }
 
 .project__description--title,
@@ -443,7 +444,7 @@ transition: all 300ms ease;
 
 /* Small phones, tablets, large smartphones */
 
-@media (768px) {
+@media (max-width: 768px) {
     nav {
         height: 68px;
     }
